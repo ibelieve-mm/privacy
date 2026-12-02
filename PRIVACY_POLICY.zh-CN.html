@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Daymoss 隐私政策：本地习惯与指标记录、导入导出、数据管理及检查更新说明。">
+  <meta name="referrer" content="no-referrer">
+  <title>Daymoss 隐私政策</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --background: #faf9fc;
+      --text: #292533;
+      --secondary: #716b7d;
+      --accent: #6d43c9;
+      --divider: #e6e1ed;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "HarmonyOS Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+      font-size: 16px;
+      line-height: 1.85;
+      overflow-wrap: anywhere;
+    }
+    main {
+      width: min(100%, 820px);
+      margin: 0 auto;
+      padding: 52px 28px 64px;
+    }
+    h1 {
+      margin: 0 0 22px;
+      font-size: 28px;
+      line-height: 1.4;
+      font-weight: 700;
+      letter-spacing: -.02em;
+    }
+    h2 {
+      margin: 32px 0 12px;
+      font-size: 19px;
+      line-height: 1.6;
+      font-weight: 650;
+      scroll-margin-top: 24px;
+    }
+    p { margin: 0 0 16px; }
+    .metadata {
+      margin-bottom: 26px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--divider);
+      color: var(--secondary);
+      font-size: 14px;
+      line-height: 1.95;
+    }
+    a { color: var(--accent); text-underline-offset: .2em; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    @media (max-width: 600px) {
+      main { padding: 28px 20px 40px; }
+      h1 { font-size: 25px; }
+      h2 { margin-top: 28px; font-size: 18px; }
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #18161d;
+        --text: #e9e5ee;
+        --secondary: #b2aabf;
+        --accent: #bea3ff;
+        --divider: #38323f;
+      }
+    }
+    @media print {
+      :root { --background: #fff; --text: #000; --secondary: #333; --accent: #000; --divider: #ccc; }
+      main { width: 100%; padding: 0; }
+      body { font-size: 11pt; }
+      h2 { break-after: avoid; }
+      p { orphans: 3; widows: 3; }
+    }
+  </style>
+</head>
+<body>
+  <main aria-label="Daymoss 隐私政策">
+    <h1>Daymoss 隐私政策</h1>
+
+    <p class="metadata">更新日期：2026年12月1日<br>
+      生效日期：2026年12月1日<br>
+      适用应用：Daymoss（mm.chenme.daymoss）<br>
+      开发者：陈蒙恩<br>
+      联系邮箱：<a href="mailto:ibelieve1210@163.com">ibelieve1210@163.com</a></p>
+
+    <p>Daymoss 提供习惯、戒断和自定义指标的本地记录与统计功能。无需注册账号，开发者没有用于接收习惯或记录数据的服务器。本政策说明应用在设备上的数据处理，以及您主动使用系统服务时的情况。</p>
+
+    <h2 id="section-1">1. 您主动输入的数据</h2>
+
+    <p>为提供记录和统计功能，应用在本机保存您创建的习惯名称、描述、开始日期、颜色、图标、指标设置，以及记录日期、备注和数值。根据您选择的模板和输入内容，记录可能包含体重、血糖、尿酸、血压等健康信息，或吸烟、饮酒等生活习惯信息。</p>
+
+    <p>这些内容仅用于本地展示、汇总、趋势绘图和数据恢复，不会由应用发送给开发者，也不会用于广告、画像、医疗诊断或自动化决策。您可以不使用健康模板，也可以不在名称、描述或备注中填写身份等个人信息。健康指标参考区间仅用于辅助展示，不能替代专业诊断或医疗建议。</p>
+
+    <p>语言、外观、统计显示、排序和悬浮按钮位置等偏好也保存在本机，以便下次使用时恢复。</p>
+
+    <h2 id="section-2">2. 本地存储与删除</h2>
+
+    <p>习惯和记录保存在应用的本地数据库中。应用还可在自身存储区域保存本地恢复快照，用于恢复数据；这些快照不是云同步。应用卸载会清除其本地应用数据，建议您提前将需要保留的数据导出到应用之外。</p>
+
+    <p>您可以编辑或删除习惯与记录，并在设置中使用“清除所有数据”。该操作要求输入界面显示的确认文字，执行后会清空数据库中的习惯与记录。此前生成的本地恢复快照作为独立文件保留，可在“本地恢复快照”列表中单独删除；已经导出到应用之外的文件也需要您自行管理或删除。系统备份、设备迁移或文件云盘功能如由您或设备系统启用，依照相应系统服务的规则运行。</p>
+
+    <h2 id="section-3">3. 导入与导出</h2>
+
+    <p>仅当您主动选择导入或导出时，应用才通过系统文件选择器读取您选择的 JSON 文件，或将数据写入您指定的位置。导出文件包含习惯及记录，可能包含您输入的健康信息和备注，请选择可信的保存位置，并审慎决定是否分享给他人。</p>
+
+    <p>如果您在系统文件选择器中选择云盘等外部服务，文件的存储和传输受该服务的隐私政策约束。Daymoss 不会自行上传导出文件。</p>
+
+    <h2 id="section-4">4. 检查更新与系统服务</h2>
+
+    <p>您在关于页面主动点击“检查更新”时，应用使用华为 AppGalleryKit 调用系统应用市场的版本检查与更新界面。该过程可能需要联网，由华为应用市场服务按照其隐私声明处理版本检查所需的应用、设备和服务信息。Daymoss 不向该接口提供您的习惯、备注或指标记录，不自动轮询更新。</p>
+
+    <p>应用不包含广告、第三方统计或行为追踪 SDK，不提供云同步、社交分享或账号登录功能。系统文件选择器等能力由 HarmonyOS 提供，遵循系统权限与安全机制；应用不索取通讯录、位置、相机或麦克风权限。</p>
+
+    <h2 id="section-5">5. 共享、保存期限与安全</h2>
+
+    <p>开发者不会出售、共享或向第三方提供您在本机记录的数据，也不主动将其传输到境外。数据在您的设备上保留，直至您删除、清除应用数据或卸载应用；已导出的副本由您自行保管。</p>
+
+    <p>应用使用系统提供的应用存储隔离机制。请妥善保管设备及导出文件，避免其他可解锁设备或访问文件的人读取您的记录。</p>
+
+    <h2 id="section-6">6. 未成年人使用</h2>
+
+    <p>如您是未成年人，请在监护人指导下使用，避免输入不必要的个人或健康信息。监护人可通过应用的编辑、删除、导出和清除功能管理设备中的记录。</p>
+
+    <h2 id="section-7">7. 政策更新与联系</h2>
+
+    <p>如数据处理方式发生变化，我们将相应更新本政策并通过适当方式告知。若未来功能需要新增权限或联网处理个人信息，将按照适用要求另行说明并取得相应授权。</p>
+
+    <p>对本政策、应用数据或隐私事项有疑问，请联系 <a href="mailto:ibelieve1210@163.com">ibelieve1210@163.com</a>。由于开发者不持有您的本地记录，处理问题时请勿通过邮件发送不必要的健康记录、导出文件或其他敏感信息。</p>
+  </main>
+</body>
+</html>
